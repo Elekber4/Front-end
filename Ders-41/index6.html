@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+        display: flex;
+        align-items: center;
+        background-color: antiquewhite;
+        }
+
+        .container div{
+        width: 100px;
+        }
+
+div button{
+padding: 10px 16px;
+background-color: aquamarine;
+background-color: dodgerblue;
+margin: 10px;
+color: white;
+text-align: center;
+line-height: 75px;
+font-size: 30px;
+}
+    </style>
+</head>
+<body>
+<div class="container">
+  <div style="order: 3;">1</div>
+  <div style="order: 1;">2</div>
+  <div style="order: 5;">3</div>
+  <div style="order: 2;">4</div>
+  <div style="order: 4; flex-grow: 5;">5</div>
+</div>
+</body>
+</html>

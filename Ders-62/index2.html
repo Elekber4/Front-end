@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Example (Width)</title>
+<style>
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header-row {
+    display: flex;
+    width: 100%;
+}
+
+.header-row > div {
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.header-row-1 .header-col-left {
+    background-color: #f0f0f0; 
+}
+
+.header-row-1 .header-col-right {
+    background-color: #d3c4ad; 
+}
+
+
+.header-row-2 .header-col-left {
+    background-color: #90ee90;
+}
+
+.header-row-2 .header-col-right {
+    background-color: #e6e6a1; 
+}
+
+
+.header-row-3 .header-col-left {
+    background-color: #ff9966; 
+}
+
+.header-row-3 .header-col-right {
+    background-color: #ffcccc; 
+}
+
+
+.col-3 {
+    width: 25%;
+}
+
+.col-4 {
+    width: 33.33%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.col-8 {
+    width: 66.66%;
+}
+
+.col-9 {
+    width: 75%;
+}
+
+.content-row {
+    display: flex;
+    flex-grow: 1; 
+}
+
+.content-left {
+border: 1px solid black;
+    width: 70%; 
+    background-color: #a7d0f0; 
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.content-left h2 {
+    margin-top: 0;
+}
+
+.content-right {
+border: 1px solid black;
+    width: 30%; 
+    background-color: #a7d0f0; 
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+    <div class="header-row header-row-1">
+        <div class="header-col-left col-6">Header's row 1 left side col-6</div>
+        <div class="header-col-right col-6">Header's row 1 right side col-6</div>
+    </div>
+
+    <div class="header-row header-row-2">
+        <div class="header-col-left col-4">Header's row 2 left side col-4</div>
+        <div class="header-col-right col-8">Header's row 2 right side col-8</div>
+    </div>
+
+    <div class="header-row header-row-3">
+        <div class="header-col-left col-9">Header's row 3 left side col-9</div>
+        <div class="header-col-right col-3">Header's row 3 right side col-3</div>
+    </div>
+
+    <div class="content-row">
+        <div class="content-left">
+            <h2>Lorem ipsum</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, et odit optio laudantium corporis quam! Vero, iste adipisci incidunt ut, eos voluptatibus unde iure tenetur tempore et molestias voluptatem possimus.</p>
+        </div>
+        <div class="content-right">
+            <h3>Image</h3>
+            </div>
+    </div>
+</body>
+</html>

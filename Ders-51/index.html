@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+
+
+        .body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        font-family: 'Public Pixel', sans-serif;
+            overflow: hidden;
+        }
+
+        button {
+            box-shadow: inset -4px -4px 0px -2px rgba(165, 165, 165, 0.767);
+        }
+
+        .container {
+            width: 600px;
+            height: 300px;
+            border: 2px solid black;
+        }
+
+        .small {
+            padding: 2px 5px;
+            font-size: 12px;
+        }
+
+        .normal {
+            font-size: 16px;
+        }
+
+        .medium {
+            font-size: 16px;
+        }
+
+        .large {
+            padding: 1px 12px;
+            font-size: 24px;
+        }
+
+        .color {
+            padding: 6px 16px;
+            color: white;
+        }
+
+        .green {
+            background-color: rgb(17, 216, 17);
+        }
+
+.blue{
+background-color: dodgerblue;
+}
+
+.yellow{
+background-color: yellow;
+}
+
+.red {
+background-color: red;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Buttons</h1>
+        <h2>sizes</h2>
+        <button class="small">small</button>
+        <button class="normal">normal</button>
+        <button class="medium">medium</button>
+        <button class="large">large</button>
+        <h2>colors</h2>
+        <button class="green color">primary</button>
+        <button class="blue color">success</button>
+        <button class="yellow color">warning</button>
+        <button class="red color">error</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            background-color: aquamarine;
+            width: 200px;
+            height: 502px;
+            border: 1px solid gray;
+        }
+
+        .iki {
+            height: 300px;
+            background-color: cornflowerblue;
+            border: 1px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h2>Services login</h2>
+        <label for="username">Username:</label>
+        <br>
+        <input type="text" name="username" id="username">
+        <br>
+        <label for="password">Password:</label>
+        <input type="text" name="password" id="password">
+        <br>
+        <label for="server">Web server:</label>
+        <br>
+        <select name="" id="">
+            <option value="Choose a server">Choose a server</option>
+            <option value="Asia">Asia</option>
+            <option value="Avropa">Avropa</option>
+        </select>
+        <br><br>
+        <label for="is">Choose a role:</label>
+        <br><br>
+        <input type="radio" name="role"><label for="role">Admin</label>
+        <input type="radio" name="role"><label for="role">Manager</label>
+        <input type="radio" name="role"><label for="role">Guest</label>
+        <br><br>
+        <label for="choose">Single sign-on to the following:</label>
+        <br>
+        <input type="checkbox" name="choose" id="choose"><label for="choose">Mail</label>
+        <br>
+        <input type="checkbox" name="payroll" id="payroll"><label for="payroll">payroll</label>
+        <br>
+        <input type="checkbox" name="Self-service" id="Self-service"><label for="Self-service">Self-service</label>
+        <br><br>
+        <input type="submit" value="Login">
+        <input type="reset">
+    </div>
+    <br><br>
+    <div class="iki">
+        <h2>Card details</h2>
+        <label for="cards">Card type:</label>
+        <br>
+        <input type="radio" name="cards" id="cards"> <label for="visa">Visa</label>
+        <input type="radio" name="amex" id="amex"><label for="amex">Amex</label>
+        <input type="radio" name="mastercard" id="mastercard"><label for="mastercard">mastercard</label>
+        <br>
+        <label for="number">Card number:</label>
+        <br>
+        <input type="password" name="number" id="number" required placeholder="xxxx-xxxx">
+        <br>
+        <label for="code">Security code:</label>
+        <br>
+        <input type="password" name="code" id="code" placeholder="123">
+        <br>
+        <label for="name">Name on card</label>
+        <br>
+        <input type="text" name="name" id="name" placeholder="Exact name as on the card">
+        <br>
+        <input type="submit" value="Buy it">
+    </div>
+</body>
+
+</html>

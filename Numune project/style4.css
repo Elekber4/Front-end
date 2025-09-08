@@ -1,0 +1,4 @@
+ul.a{list-style-type: circle;list-style-position: inside;}
+ul.b{list-style-type: square;}
+ol.c{list-style-type: upper-roman;}
+ol.d{list-style-type: lower-alpha;}

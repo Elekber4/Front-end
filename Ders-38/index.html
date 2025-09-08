@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,
+        tr,
+        td,
+        th {
+            border: 2px solid black;
+        }
+
+        table {
+            border: 5px black;
+            border-style: outset;
+            width: 100%;
+        }
+
+        th {
+            padding: 10px;
+        }
+
+        td {
+            height: 20px;
+            width: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="5">CV</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="2"><label for="name">Ad:</label></td>
+                    <td colspan="3">
+                        <input type="text" name="name" id="name" placeholder="Ad daxil edin...">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label for="surname">Soyad</label>
+                    </td>
+                    <td colspan="3">
+                        <input type="text" name="surname" id="surname" placeholder="Soyad daxil edin...">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"> <Label for="unvan">Unvan</Label></td>
+                    <td colspan="3">
+                        <input type="text" name="unvan" id="unvan" placeholder="Unvan daxil edin">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label for="Dogum tarixi">Dogum tarixi</label>
+                    </td>
+                    <td colspan="3"><input type="date" name="Dogum tarixi" id="Dogum tarixi"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"> <label for="Elektron unvan">Elektron unvan</label></td>
+                    <td colspan="3"><input type="email" name="Elektron unvan" id="Elektron unvan"
+                            placeholder="numune@gmail.com"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="bir"><label for="Yas">Yas</label></td>
+                    <td colspan="3"><input type="text" name="Yas" id="Yas" placeholder="Yas"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label for="Kod">Kod</label></td>
+                    <td colspan="3"><input type="password" name="Kod" id="Kod" placeholder="Sifrenizi daxil edin"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label for="Gender">Gender</label></td>
+                    <td colspan="3"><input type="checkbox"><label>Kisi</label><input
+                            type="checkbox"><label>Qadin</label></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label for="Milliyyet">Milliyyet</label></td>
+                    <td colspan="3"><select name="Milliyyet">
+                            <option value="Azerbaycan">Azerbaycan</option>
+                            <option value="Rusiya">Rusiya</option>
+                            <option value=" Turkiye">Turkiye</option>
+                            <option value="Ingiltere">Ingiltere</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label for="Bacariqlar">Bacariqlar</label></td>
+                    <td colspan="3"><input type="checkbox" name="Bacariqlar" id="Bacariqlar"><label>Java</label><input
+                            type="checkbox"><label>css</label><input type="checkbox" name="Bacariqlar"
+                            id="Bacariqlar"><label>c++</label></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="5"><input type="submit" value="Yadda saxla"></th>
+                </tr>
+            </tfoot>
+        </table>
+    </form>
+</body>
+
+</html>

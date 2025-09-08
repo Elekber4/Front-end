@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+body{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.container{
+position: absolute;
+display: flex;
+justify-content: center;
+flex-direction: column;
+}
+
+.bir{
+position: absolute;
+left: 330px;
+width: 80px;
+height: 80px;
+background-color: greenyellow;
+border-radius: 12px;
+transition-duration: 3s;
+display: flex;
+}
+
+.bir:hover{
+translate: 0px 50px ;
+}
+
+.iki{
+position: absolute;
+left: 170px;
+bottom: 5px;
+width: 80px;
+height: 80px;
+background-color: pink;
+border-radius: 12px;
+transition-duration: 3s;
+display: flex;
+
+}
+
+.iki:hover{
+transform: rotate(90deg) ;
+}
+
+.uc{
+width: 80px;
+height: 80px;
+background-color: blue;
+border-radius: 12px;
+transition-duration: 3s;
+display: flex;
+transition: width 2s,height 1s;
+transition-timing-function: cubic-bezier(0.175, 0.885, 0.32,1.275);
+}
+
+.uc:hover{
+width: 100px;
+height: 140px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="bir"></div>
+<div class="iki"></div>
+<div class="uc"></div>
+</div>
+</body>
+</html>

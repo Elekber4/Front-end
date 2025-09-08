@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ .body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+ }
+
+ .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 800px;
+    height: 650px;
+    background-color: rgb(167, 167, 167);
+    margin-left: 380px;
+    margin-top: 38px;
+ }
+
+ .medium {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 77%;
+    height: 340px;
+    gap: 10px;
+ }
+
+ .money {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    height: 340px;
+    background-color: white;
+ }
+
+ .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background-color: aqua;
+ }
+
+ .whiteDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 77%;
+    height: 230px;
+    background-color: white;
+ }
+
+ .greyDiv {
+    width: 80%;
+    height: 20px;
+    border-radius: 10px;
+    background-color: rgb(167, 167, 167);
+ }
+
+ .p1 {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+ }
+
+.p2, .Dollar {
+    color: gray;
+    overflow: hidden;
+}
+.Dollar {
+    font-weight: bold;
+    font-size: 37px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="medium">
+            <div class="money">
+                <div class="header"><p class="p1">Basic</p></div>
+                <p class="Dollar">$5</p>
+                <p class="p2">per month Lorem ipsum dolor sit  amet consectetur adipisicing elit. Vero exercitationem, enim voluptas alias debitis porro nostrum  excepturi.</p>
+            </div>
+            <div class="money">
+                <div class="header"><p class="p1">Pro</p></div>
+                <p class="Dollar">$10</p>
+                <p class="p2">per month  Lorem ipsum dolor sit amet consectetur adipisicing elit.  Vero exercitationem, enim voluptas alias debitis porro nostrum  excepturi.</p>
+            </div>
+            <div class="money">
+                <div class="header"><p class="p1">Premium</p></div>
+                <p class="Dollar">$20</p>
+                <p class="p2">per month Lorem ipsum dolor sit  amet consectetur adipisicing elit.  Vero exercitationem, enim voluptas alias debitis porro nostrum  excepturi.</p>
+            </div>
+        </div>
+        <div class="whiteDiv">
+            <div class="greyDiv"></div>
+            <div class="greyDiv"></div>
+            <div class="greyDiv"></div>
+        </div>
+    </div>
+</body>
+</html>

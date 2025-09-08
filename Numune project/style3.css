@@ -1,0 +1,30 @@
+body {
+  margin: 0 auto;
+  padding: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+table {
+  border-collapse: collapse;
+  border: 1px solid black;
+  margin: 25px 0px 0px 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition-duration: 0.5s;
+  box-shadow: 15px 15px 30px gray;
+}
+
+tr {
+  border: 1px solid black;
+}
+
+th {
+  background-color: rgb(0, 255, 13);
+  color: white;
+}
+
+tr:hover {
+  background-color: rgb(75, 75, 75);
+}
+table,th,td{padding: 10px;}

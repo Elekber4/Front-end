@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid rgba(147, 147, 147, 0.774);
+    margin: 7px 8px;
+}
+
+tr {
+    border: 1px solid rgba(147, 147, 147, 0.774);
+    padding: 4px;
+}
+
+th {
+    border: 1px solid rgba(147, 147, 147, 0.774);
+    padding: 4px;
+}
+
+td {
+    border: 1px solid rgba(147, 147, 147, 0.774);
+    padding: 4px;
+    font-weight: bold;
+}

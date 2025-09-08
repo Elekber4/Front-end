@@ -1,0 +1,80 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+<style>
+body {
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    margin-left: 60px;
+    margin-top: 25px;
+}
+
+.div1 , .div2 , .div3 {
+    width: 243px;
+    height: 243px;
+    color: white;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(9, 122, 220);
+    z-index: 2;
+    font-size: 19px;
+    text-align: center;
+}
+
+.black {
+    display: flex;
+    justify-content: center;
+    background-color: red;
+    width: 80%;
+    height: 200px;
+    margin-top: 30px;
+}
+
+.p1 {
+    margin-top: 60px;
+}
+
+.div2 {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(0, 115, 255, 0.507);
+    position: absolute;
+    top: 30px;
+    left: 110px;
+    margin-bottom: 500px;
+    z-index: 3;
+    font-size: 19px;
+}
+
+.p2 {
+    margin-top: 80px;
+}
+
+.div3 {
+    background-color: rgb(244, 6, 6);
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    z-index: -1;
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+    <div class="div1"><p class="p">Blue</p> <div class="black"><p class="p1">Black</p></div></div>
+    <div class="div2"><p class="p2">Green</p></div>
+    <div class="div3"></div>
+    </div>
+</body>
+</html>

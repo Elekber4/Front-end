@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        table {
+            border-collapse: collapse;
+            border: 2px solid black;
+        }
+        table,tr,td,th{
+            padding: 10px;
+        }
+        th {
+            border: 2px solid black;
+            color: white;
+            background-color: chartreuse;
+        }
+
+        .greenth {
+            background-color: green;
+            text-align: center;
+        }
+
+        /* 2n+1 tek 2n cut */
+        tbody tr:nth-child(2n+1) {
+            background-color: rgb(207, 207, 207);
+        }
+        tbody tr:nth-child(2n) td {
+            border-left: 1px solid gray;
+        }
+
+    </style>
+</head>
+
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th class="greenth" colspan="4">Placeholder Text</th>
+            </tr>
+            <tr>
+                <th class="smallplace" rowspan="2" colspan="2">Placeholder</th>
+                <th class="smallplace" colspan="2">Placeholder</th>
+            </tr>
+            <tr>
+                <th class="Bigplace" colspan="1">Placeholder</th>
+                <th class="tallplace" colspan="1">Placeholder</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="2">asdf</td>
+                <td>asdf</td>
+                <td>asdf</td>
+            </tr>
+            <tr>
+                <td colspan="2">asdf</td>
+                <td>asdf</td>
+                <td>asdf</td>
+            </tr>
+            <tr>
+                <td colspan="2">asdf</td>
+                <td>asdf</td>
+                <td>asdf</td>
+            </tr>
+            <tr>
+                <td colspan="2">asdf</td>
+                <td>asdf</td>
+                <td>asdf</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th colspan="2">total</th>
+                <th colspan="2">asdf</th>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
